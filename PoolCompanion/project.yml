@@ -1,0 +1,25 @@
+
+name: PoolCompanion
+
+options:
+  bundleIdPrefix: com.poolcompanion
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  PoolCompanion:
+    type: application
+    platform: iOS
+    sources:
+      - path: PoolCompanion
+        excludes:
+          - Info.plist
+    info:
+      path: PoolCompanion/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.poolcompanion.app
+        PRODUCT_NAME: "8 Ball Companion"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
